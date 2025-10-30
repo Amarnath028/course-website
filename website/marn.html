@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>MARN Stack - LearnTech</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Navbar (same as other pages) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">LearnTech</a>
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a
+                            class="nav-link dropdown-toggle active"
+                            href="#"
+                            data-bs-toggle="dropdown"
+                            aria-expanded="false"
+                            >Courses</a
+                        >
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="mern.html">MERN Stack</a></li>
+                            <li><a class="dropdown-item active" href="marn.html">MARN Stack</a></li>
+                            <li><a class="dropdown-item" href="devops.html">DevOps</a></li>
+                            <li><a class="dropdown-item" href="aws.html">AWS</a></li>
+                            <li><a class="dropdown-item" href="python.html">Python</a></li>
+                            <li><a class="dropdown-item" href="java.html">Java</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <a href="login.html" class="btn btn-outline-light me-2">Sign In</a>
+                <a href="signup.html" class="btn btn-success">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section
+        class="hero-image d-flex align-items-center justify-content-center"
+        style="background-image: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?fit=crop&w=1200&q=80'); min-height: 350px; background-size: cover; background-position: center;"
+    >
+        <div class="text-white text-center p-4 bg-dark bg-opacity-50 rounded-3">
+            <h1 class="display-2 fw-bold">MARN Stack</h1>
+            <p class="lead fs-4">Modern web development with MongoDB, Angular, React, and Node.js</p>
+        </div>
+    </section>
+
+    <!-- Main content -->
+    <main class="container my-5">
+        <div class="row align-items-center">
+            <div class="col-md-7">
+                <h2>About the Course</h2>
+                <p>
+                    The MARN Stack brings together MongoDB, Angular, React, and Node.js to build dynamic and scalable web applications using popular front-end frameworks.
+                    This course covers building full stack applications with an emphasis on responsive front-end user experience.
+                </p>
+
+                <h4>Course Highlights</h4>
+                <ul>
+                    <li>Master Angular and React for frontend development.</li>
+                    <li>Use Node.js and Express for backend REST API services.</li>
+                    <li>Manage databases using MongoDB effectively.</li>
+                </ul>
+
+                <h4>Career Advantages and Application</h4>
+                <ul>
+                    <li>Work as a full stack developer with modern techniques.</li>
+                    <li>Build enterprise-ready responsive web platforms.</li>
+                    <li>Opportunity to pursue roles in startups, agencies, and corporates.</li>
+                </ul>
+                <div class="mt-4 p-4 bg-light rounded shadow-sm enroll-section">
+                    <h5 class="mb-2 text-primary fw-bold">Master MARN Stack Development!</h5>
+                    <p class="mb-3">Join today to learn MongoDB, Angular, React, and Node.js for modern full-stack development.</p>
+                    <a href="details.html" class="btn btn-warning enroll-btn px-4 py-2 fw-bold">Enroll Now</a>
+                </div>
+            </div>
+
+            <div class="col-md-5">
+                <img
+                    src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?fit=crop&w=600&q=80"
+                    alt="MARN Stack Illustration"
+                    class="img-fluid rounded shadow"
+                />
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-primary text-white text-center py-3">
+        <p class="mb-0">&copy; 2025 LearnTech Courses. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

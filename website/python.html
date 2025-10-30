@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Python Course - LearnTech</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Navbar (same as other pages) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">LearnTech</a>
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a
+                            class="nav-link dropdown-toggle active"
+                            href="#"
+                            data-bs-toggle="dropdown"
+                            aria-expanded="false"
+                        >Courses</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="mern.html">MERN Stack</a></li>
+                            <li><a class="dropdown-item" href="marn.html">MARN Stack</a></li>
+                            <li><a class="dropdown-item" href="devops.html">DevOps</a></li>
+                            <li><a class="dropdown-item" href="aws.html">AWS</a></li>
+                            <li><a class="dropdown-item active" href="python.html">Python</a></li>
+                            <li><a class="dropdown-item" href="java.html">Java</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <a href="login.html" class="btn btn-outline-light me-2">Sign In</a>
+                <a href="signup.html" class="btn btn-success">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section
+        class="hero-image d-flex align-items-center justify-content-center"
+        style="background-image: url('https://images.unsplash.com/photo-1517433456452-f9633a875f6f?fit=crop&w=1200&q=80'); min-height: 350px; background-size: cover; background-position: center;"
+    >
+        <div class="text-white text-center p-4 bg-dark bg-opacity-50 rounded-3">
+            <h1 class="display-2 fw-bold">Python Programming</h1>
+            <p class="lead fs-4">Learn to build powerful applications with Python</p>
+        </div>
+    </section>
+
+    <!-- Main content -->
+    <main class="container my-5">
+        <div class="row align-items-center flex-row">
+            <div class="col-12 col-md-7 order-1 order-md-1">
+                <h2>Course Overview</h2>
+                <p>
+                    Master Python from basics to advanced topics including data analysis, web development, and automation.
+                    This course features real-world projects and popular Python libraries such as Django and Flask.
+                </p>
+
+                <h4>Key Learning Points</h4>
+                <ul>
+                    <li>Python syntax and programming fundamentals.</li>
+                    <li>Working with data, files, and APIs.</li>
+                    <li>Building web apps with Django and Flask.</li>
+                </ul>
+
+                <h4>Career Opportunities</h4>
+                <ul>
+                    <li>Data Scientist, Python Developer, Automation Engineer roles.</li>
+                    <li>Prepare for certifications like PCEP and PCAP.</li>
+                    <li>Strong demand for Python skills in AI, ML, web, and automation fields.</li>
+                </ul>
+                <div class="mt-4 p-4 bg-light rounded shadow-sm enroll-section">
+                    <h5 class="mb-2 text-primary fw-bold">Start Your Python Programming Journey!</h5>
+                    <p class="mb-3">Join now to master Python fundamentals, data science, automation, and real-world projects.</p>
+                    <a href="details.html" class="btn btn-warning enroll-btn px-4 py-2 fw-bold">Enroll Now</a>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-5 order-2 order-md-2 d-flex justify-content-md-end">
+                <img
+                    src="https://images.unsplash.com/photo-1517433456452-f9633a875f6f?fit=crop&w=600&q=80"
+                    alt="Python Course Illustration"
+                    class="img-fluid rounded shadow"
+                    style="max-width: 100%; height: auto;"
+                />
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-primary text-white text-center py-3">
+        <p class="mb-0">&copy; 2025 LearnTech Courses. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

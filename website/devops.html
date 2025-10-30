@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>DevOps Course - LearnTech</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">LearnTech</a>
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown" aria-expanded="false">Courses</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="mern.html">MERN Stack</a></li>
+                            <li><a class="dropdown-item" href="marn.html">MARN Stack</a></li>
+                            <li><a class="dropdown-item active" href="devops.html">DevOps</a></li>
+                            <li><a class="dropdown-item" href="aws.html">AWS</a></li>
+                            <li><a class="dropdown-item" href="python.html">Python</a></li>
+                            <li><a class="dropdown-item" href="java.html">Java</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <a href="login.html" class="btn btn-outline-light me-2">Sign In</a>
+                <a href="signup.html" class="btn btn-success">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section
+        class="hero-image d-flex align-items-center justify-content-center"
+        style="background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?fit=crop&w=1200&q=80'); min-height: 350px; background-size: cover; background-position: center;"
+    >
+        <div class="text-white text-center p-4 bg-dark bg-opacity-50 rounded-3">
+            <h1 class="display-2 fw-bold">DevOps Course</h1>
+            <p class="lead fs-4">Master Jenkins, Docker, Kubernetes & AWS Cloud Automation</p>
+        </div>
+    </section>
+
+    <!-- Main content -->
+    <main class="container my-5">
+        <div class="row align-items-center">
+            <div class="col-md-7">
+                <h2>About the Course</h2>
+                <p>
+                    This DevOps course teaches best practices for automating software delivery and infrastructure changes.
+                    Learn CI/CD pipelines, container orchestration, and cloud deployments using the latest tools and techniques.
+                </p>
+                <h4>Course Highlights</h4>
+                <ul>
+                    <li>Building continuous integration and delivery pipelines with Jenkins.</li>
+                    <li>Docker containerization and Kubernetes orchestration.</li>
+                    <li>Cloud automation and infrastructure as code.</li>
+                </ul>
+                <h4>Career Impact and Applications</h4>
+                <ul>
+                    <li>Become a valuable DevOps engineer or site reliability engineer.</li>
+                    <li>Automate complex system management and deployment tasks.</li>
+                    <li>Work in startups, large enterprises, and cloud service providers.</li>
+                </ul>
+                <!-- Enroll Section -->
+                <div class="mt-4 p-4 bg-light rounded shadow-sm enroll-section">
+                    <h5 class="mb-2 text-primary fw-bold">Ready to Boost Your Career?</h5>
+                    <p class="mb-3">Enroll now to get full access to all DevOps modules, hands-on labs, and expert instructor support!</p>
+                    <a href="details.html" class="btn btn-warning enroll-btn px-4 py-2 fw-bold">Enroll Now</a>
+                </div>
+            </div>
+            <div class="col-md-5 d-flex justify-content-md-end">
+                <img
+                    src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?fit=crop&w=600&q=80"
+                    alt="DevOps Illustration"
+                    class="img-fluid rounded shadow"
+                    style="max-width: 100%; height: auto;"
+                />
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-primary text-white text-center py-3">
+        <p class="mb-0">&copy; 2025 LearnTech Courses. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
